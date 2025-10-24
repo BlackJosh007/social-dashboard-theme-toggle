@@ -1,0 +1,287 @@
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+/* RESET STYLES */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    padding: 2rem 4rem;
+    transition-property: background;
+    transition-duration: 0.5s;
+    transition-timing-function: ease;
+}
+
+h1 {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+
+/* LIGHT TEXTS */
+.dark,
+.toggle {
+    font-size: 12px;
+    color: hsl(228, 12%, 44%);
+}
+
+
+/* BUTTON STYLE */
+#toggle {
+    background: linear-gradient(to right, hsl(210, 79%, 56%), hsl(146, 68%, 55%));
+    width: 2.5rem;
+    height: 1.2rem;
+    border: none;
+    border-radius: 12px;
+}
+
+/* #toggle.active {} */
+
+
+/* HEADER STYLES */
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.heading_right {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+}
+
+.circle {
+    position: relative;
+    top: 1px;
+    /* left: 2px; */
+    right: -22px;
+    width: 15px;
+    height: 15px;
+    background-color: white;
+    border: none;
+    border-radius: 50%;
+    transition-property: right, background;
+    transition-duration: 0.5s;
+    transition-timing-function: ease;
+}
+
+.circle.active {
+    right: -2px;
+    background: hsl(228, 28%, 20%);
+}
+
+
+/* FLEX PART */
+.follower {
+    letter-spacing: 5px;
+}
+
+.each_item {
+    background: hsl(227, 47%, 96%);
+    margin-top: 1rem;
+    height: 13rem;
+    width: 17rem;
+    min-width: 12rem;
+    padding: 1rem;
+    /* padding-top: 2rem; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+    transition-property: background, filter;
+    transition-duration: 0.5s;
+    transition-timing-function: ease;
+}
+
+.each_item:hover {
+    filter: brightness(95%);
+}
+
+.facebook {
+    border-top: hsl(208, 92%, 53%) 4px solid;
+}
+
+.twitter {
+    border-top: hsl(203, 89%, 53%) 4px solid;
+}
+
+.instagram {
+    border-top: 4px solid;
+    border-image: linear-gradient(to right, hsl(37, 97%, 70%), hsl(5, 77%, 71%), hsl(329, 70%, 58%)) 1;
+    border-radius: 6px;
+}
+
+.youtube {
+    border-top: hsl(348, 97%, 39%) 4px solid;
+}
+
+.flex-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+    gap: 1.5rem;
+    justify-content: center;
+    /* align-items: center; */
+    width: 100%;
+}
+
+.icon {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+    top: -1rem;
+}
+
+
+/* GRID PART */
+h2 {
+    font-size: 2rem;
+}
+
+.direction {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    position: relative;
+    top: 1.5rem;
+}
+
+.direction p {
+    font-size: 10px;
+    color: hsl(163, 72%, 41%);
+    font-weight: 600;
+}
+
+.direction .red {
+    color: hsl(356, 69%, 56%);
+}
+
+h3 {
+    margin-top: 1rem;
+    color: hsl(228, 12%, 44%);
+}
+
+
+.each_grid {
+    background: hsl(227, 47%, 96%);
+    margin-top: 1rem;
+    height: 7rem;
+    width: 17rem;
+    min-width: 17rem;
+    /* max-width: 18rem; */
+    min-width: 12rem;
+    padding: 1rem;
+    border-radius: 6px;
+    transition-property: background, filter;
+    transition-duration: 0.5s;
+    transition-timing-function: ease;
+
+}
+
+.each_grid:hover {
+    filter: brightness(95%);
+}
+
+.card-top,
+.card-button {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    /* align-items: flex-start; */
+}
+
+.card-button {
+    position: relative;
+    top: 1.7rem;
+}
+
+.card-button h2 {
+    font-size: 1.5rem;
+}
+
+.page-views {
+    font-size: 12px;
+    color: hsl(228, 12%, 44%);
+}
+
+.percentage {
+    display: flex;
+    flex-direction: row;
+    gap: 2px;
+    justify-content: center;
+    align-items: center;
+}
+
+.percentage p {
+    font-size: 12px;
+    color: hsl(163, 72%, 41%);
+    font-weight: 700;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+    column-gap: 1.2rem;
+    row-gap: 1.2rem;
+    justify-content: center;
+}
+
+/* DARK THEME TOGGLE */
+/*
+body.dark_theme {
+    background: hsl(230, 17%, 14%)
+}
+
+
+.each_item.dark_theme,
+.each_grid.each_item.dark_theme {
+    background: hsl(228, 28%, 20%);
+}
+
+h2.dark_theme {
+    color: (0, 100%, 100%);
+}
+
+.dark.dark_theme,
+.page-views.dark_theme {
+    color: hsl(230, 22%, 74%);
+} */
+
+.DarkTheme {
+    background: hsl(230, 17%, 14%);
+}
+
+.DarkTheme .each_item,
+.DarkTheme .each_grid {
+    background: hsl(228, 28%, 20%);
+}
+
+.DarkTheme .each_item:hover,
+.DarkTheme .each_grid:hover {
+    filter: brightness(150%);
+}
+
+.DarkTheme h2 {
+    color: hsl(0, 100%, 100%);
+}
+
+.DarkTheme .dark,
+.DarkTheme .page-views {
+    color: hsl(230, 22%, 74%);
+}
+
+.DarkTheme .toggle {
+    color: hsl(0, 100%, 100%);
+}
+
+.DarkTheme .heading_left h1 {
+    color: hsl(0, 100%, 100%);
+}
